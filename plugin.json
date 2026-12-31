@@ -1,0 +1,47 @@
+{
+  "name": "Ammonitez",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Amnz",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "AMMONITEZ",
+  "knobs": [
+    {
+      "parameter": 1,
+      "label": "Window"
+    },
+    {
+      "parameter": 2,
+      "label": "Glitch"
+    },
+    {
+      "parameter": 11,
+      "label": "Blend"
+    }
+  ],
+  "shiftKnobs": [
+    {
+      "parameter": 3,
+      "label": "Bend"
+    },
+    {
+      "parameter": 4,
+      "label": "Erode"
+    },
+    {
+      "parameter": 7,
+      "label": "Fade"
+    }
+  ],
+  "file32": "VST/ammonitez-arm32.so",
+  "file64": "VST/ammonitez-arm64.so",
+  "description": "Grabs what you play onto a loop of tape, then bends, stutters and wears it out",
+  "author": "GreasyCratez",
+  "url": "https://greasy.wtf",
+  "license": "MIT"
+}
